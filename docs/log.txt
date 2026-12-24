@@ -282,3 +282,8 @@ SELECT * FROM weights ORDER BY weight ASC, date DESC
 
 
 5/5/2024: Replaced youtube video on home page with video that is not age restriced.
+
+12/24/2026: Added script to imports weights from excel file into `weights` table.
+If the spreadsheet has a date that is not currently in `weights` table then a record is created.
+Dates from spreadsheet with one weight will have timestamp of 11:00PM, if two weights are listed
+for a date then the first weight will have a timestamp of 8:00AM.
